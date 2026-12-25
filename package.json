@@ -1,0 +1,15 @@
+{
+  "name": "my-accounts",
+  "version": "1.0.0",
+  "description": "My Accounts",
+  "author": "Dijo A C",
+  "main": "main.js",
+  "devDependencies": { "electron": "^43", "electron-builder": "^26" },
+  "build": {
+    "appId": "com.dijo.myaccounts",
+    "productName": "My Accounts",
+    "files": ["index.html", "main.js", "preload.js", "icon.ico", "package.json"],
+    "win": { "target": "nsis", "icon": "icon.ico" },
+    "nsis": { "oneClick": true, "createDesktopShortcut": true }
+  }
+}
